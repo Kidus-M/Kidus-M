@@ -43,8 +43,8 @@
   },
   "leetcode": {
     "user": "Kidus_Mesfin",
-    "total": 1057,
-    "easy": 285,
+    "total": 1058,
+    "easy": 286,
     "medium": 604,
     "hard": 168,
     "contestRating": 1581
@@ -53,7 +53,7 @@
     "version": "0.6.1",
     "stars": 8
   },
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "github": {
     "publicRepos": 42,
     "since": 2023
